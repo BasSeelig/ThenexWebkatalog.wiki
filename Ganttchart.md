@@ -1,1 +1,1 @@
-![](https://github.com/BasSeelig/ThenexWebkatalog/blob/main/gantt_v1.png)
+![](https://github.com/BasSeelig/ThenexWebkatalog/blob/main/gantt-chart_L.xlsx)
